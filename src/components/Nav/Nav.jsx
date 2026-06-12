@@ -1,13 +1,23 @@
-
+import { Star, Folder, HomeIcon, User2 } from "lucide-react"
+import "./Nav.css"
 
 
 export function Nav(){
 
     return (
         <>
-        <div className="max-sm:fixed bottom-0">
-            navbar
-        </div>
+      <div className="mx-auto fixed">
+          <div className="flex px-3 justify-between items-center max-sm:fixed bottom-5 bg-blue-400 border-2 z-99 absolute left-5.5 w-[88vw] h-15 ">
+            <HomeIcon size={28} style={{fill: "black", backgroundColor: "orange"}} className="icon"/>
+            <Star size={30} style={{fill: "black"}} className="icon"/>
+            <Folder size={29} style={{fill: "black"}} className="icon"/>
+            <User2 size={29} style={{fill: "black"}} className="icon"/>
+          </div>
+        <div className="max-sm:fixed relative right-4.5 bottom-4 bg-black w-[89vw] h-15">
+
+            
+          </div>
+      </div>
         </>
     )
 }

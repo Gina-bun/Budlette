@@ -1,6 +1,6 @@
 import { Dashboard } from "./pages/dashboard/Dashboard";
-import "./App.css";
 import { Nav } from "./components/Nav/Nav";
+import "./App.css"
 
 function App() {
   return (

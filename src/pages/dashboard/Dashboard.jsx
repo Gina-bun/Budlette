@@ -9,18 +9,27 @@ import { JournalFeed } from "./JournalFeed/JournalFeed";
 export function Dashboard() {
   return (
     <>
-      <div className="px-3 pt-3">
+      <div className="py-3 grid gap-2">
         <div className="logo text-center font-bold">
-            <p>Budlette Dashboard</p>
+          <p>Budlette Dashboard</p>
         </div>
         <GreetingHeader />
-        <MoodCheckin />
+
+        {/* dashbaord body */}
+        <div className="overflow-y-auto grid gap-2">
+             <MoodCheckin />
         <WindowCard title="stats" bgColor="bg-green-300" height="h-42">
           <StatRow />
         </WindowCard>
-        <MoodChart />
+
+        {/* mood chart and  journal feed*/}
+        <div className="grid max-sm:grid-cols-2">
+          <MoodChart />
+          <JournalFeed />
+        </div>
+
         <DailyQuote />
-        <JournalFeed />
+        </div>
       </div>
     </>
   );

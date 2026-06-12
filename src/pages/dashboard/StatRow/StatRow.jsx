@@ -1,0 +1,30 @@
+import sleep from "../../../assets/sleep.png"
+import water from "../../../assets/water.png"
+import fire from "../../../assets/fire.png"
+import "./StatRow.css"
+
+export function StatRow() {
+  return (
+    <>
+      <div>
+        <div className="flex justify-center gap-3 py-5 px-3">
+          <div className="stat">
+            <img src={sleep} alt="sleep" width={54} height={54} style={{marginLeft: "auto", marginRight: "auto"}} />
+            <h3>7h</h3>
+             <p>sleep hours</p>
+          </div>
+          <div className="stat">
+            <img src={water} alt="sleep" width={54} height={54} style={{marginLeft: "auto", marginRight: "auto"}} />
+            <h3>1.5L</h3>
+            <p>water drank</p>
+            </div>
+          <div className="stat">
+            <img src={fire} alt="sleep" width={54} height={54} style={{marginLeft: "auto", marginRight: "auto"}} />
+            <h3>19 days</h3>
+           <p> current streak</p>
+            </div>
+        </div>
+      </div>
+    </>
+  );
+}

@@ -20,8 +20,8 @@ export function Dashboard() {
 
         {/* dashbaord body */}
         <div className="grid gap-4 px-2 pt-24 pb-24">
-            <WindowCard title="Today's mood" bgColor="bg-blue-200" height="h-22">
-                 <MoodCheckin />
+            <WindowCard title="Mood Chart" bgColor="bg-blue-200" height="h-48">
+                 <MoodChart />
             </WindowCard>
         <WindowCard title="stats" bgColor="bg-green-300" height="h-42">
           <StatRow />
@@ -30,7 +30,7 @@ export function Dashboard() {
         {/* mood chart and  journal feed*/}
         <div className="grid grid-cols-2 gap-2 bg-rose-200 p-1 pb-1">
             <WindowCard title=".☘︎ ݁˖" height="h-40" bgColor="bg-rose-300">
-                 <MoodChart />
+                 <MoodCheckin/>
             </WindowCard>
            <WindowCard title="✎𓂃" height="h-40" bgColor="bg-zinc-300">
             <JournalFeed />

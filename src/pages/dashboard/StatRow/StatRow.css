@@ -1,5 +1,5 @@
 @import "tailwindcss";
 
 @utility stat{
-    @apply flex flex-col items-center text-[13.5px] font-medium;
+    @apply flex flex-col items-center text-[13.5px] md:text-[15px] font-medium md:my-auto;
 }

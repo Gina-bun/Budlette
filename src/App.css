@@ -2,4 +2,11 @@
 
 body{
   padding: 0 12px 12px 12px;
+   
+}
+
+@media (min-width: 770px){
+  body{
+     overflow: hidden;
+  }
 }

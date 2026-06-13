@@ -7,7 +7,7 @@ export function StatRow() {
   return (
     <>
       <div>
-        <div className="flex justify-center gap-4 py-5 px-3">
+        <div className="flex justify-center gap-4 py-5 px-3 md:items-center md:h-93">
           <div className="stat">
             <img src={sleep} alt="sleep" width={54} height={54} style={{marginLeft: "auto", marginRight: "auto"}} />
             <h3 className="pt-1.5">7h</h3>

@@ -3,3 +3,7 @@
 @utility icon{
     @apply p-1 rounded-sm;
 }
+
+@utility nav-link{
+    @apply text-2xl hover:text-indigo-400;
+}

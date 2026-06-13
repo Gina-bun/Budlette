@@ -29,3 +29,35 @@
   min-height: 18px;
   margin-bottom: -10px;
 }
+
+@media (min-width: 778px) {
+
+  .mood-row {
+    position: relative;
+    width: auto;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    gap: 12px;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .mood{
+    font-size: 45px;
+    margin-top: 60px;
+  }
+
+  .mood-label{
+    font-size: 11px;
+    margin-bottom: 0px;
+    margin-top: 25px;
+  }
+
+  .mood-row .mood {
+    position: static;
+    transform: none;
+    left: auto;
+    top: auto;
+  }
+}

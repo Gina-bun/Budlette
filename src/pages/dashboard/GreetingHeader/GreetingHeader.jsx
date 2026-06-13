@@ -7,8 +7,10 @@ export function GreetingHeader(){
     const dateString = date.toLocaleDateString("en-US", options)
     return (
         <>
-        <h1 className="text-xl font-medium">Hi Gina</h1>
-        <p className="text-md">{dateString}</p>
+        <div className="pl-3">
+            <h1 className="text-[14px] font-bold">Hi Gina!<span className="text-indigo-500">(๑'ᵕ'๑)⸝*</span></h1>
+        <p className="text-[18px] font-medium">{dateString}</p>
+        </div>
         </>
     )
 }

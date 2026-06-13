@@ -8,7 +8,7 @@ export function WindowCard({children, title, bgColor, height}){
         <>
       <div className="relative">
             <div className={`wrapper ${bgColor} border-2 ${height} relative w-[99%] z-99`}>
-            <div className="title-bar border-b-2 flex justify-between px-1">
+            <div className="title-bar border-b-2 flex justify-between items-center px-1">
                 <h3 className="font-bold">{title}</h3>
                 <div className="flex gap-1 items-center justify-end">
                     <LiaWindowMinimize size={20} style={{strokeWidth: "1px"}}/>

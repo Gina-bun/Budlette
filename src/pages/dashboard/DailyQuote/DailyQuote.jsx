@@ -4,11 +4,11 @@ export function DailyQuote(){
 
     return (
         <>
-        <div className="p-1">
-            <h3>Quote title</h3>
-            <p className="quote">
-                Lorem, ipsum dolor sit amet consectetur adipisicing elit. Aspernatur dolorem tempore quo nostrum dignissimos veritatis?
+        <div className="flex flex-col p-2 text-sm">
+            <p className="quote text-lg">
+               "Almost everything will work again if you unplug it for a few minutes, including you."
             </p>
+            <p className="author ml-auto mr-4 font-medium text-rose-600 text-xl">-Anne Lamott</p>
         </div>
         </>
     )

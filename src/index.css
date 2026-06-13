@@ -1,6 +1,15 @@
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap');
+
 @import "tailwindcss";
+
 
 
   body{
     background-color: #fafaec;
+     font-family: 'VT323', monospace;
+      font-size: 10px;
   }
+
+  h1, h2, h3, .window-title {
+  font-family: 'Press Start 2P', monospace;
+}

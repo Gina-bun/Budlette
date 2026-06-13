@@ -11,7 +11,7 @@ export function Dashboard() {
     <>
        <div className="fixed top-0 py-1 bg-[#fafaec] z-100 w-full">
               <div className="logo text-center font-bold">
-          <p>Budlette Dashboard</p>
+          <p className="text-xl pb-3 pt-1">Budlette Dashboard</p>
         </div>
         <GreetingHeader />
         </div>
@@ -27,17 +27,17 @@ export function Dashboard() {
           <StatRow />
         </WindowCard>
 
-        {/* mood chart and  journal feed*/}
+        {/* mood checkin and  journal feed*/}
         <div className="grid grid-cols-2 gap-2 bg-rose-200 p-1 pb-1">
-            <WindowCard title=".☘︎ ݁˖" height="h-40" bgColor="bg-rose-300">
+            <WindowCard title=".☘︎ ݁˖" height="h-45" bgColor="bg-zinc-300">
                  <MoodCheckin/>
             </WindowCard>
-           <WindowCard title="✎𓂃" height="h-40" bgColor="bg-zinc-300">
+           <WindowCard title="✎𓂃" height="h-45" bgColor="bg-zinc-300">
             <JournalFeed />
            </WindowCard>
         </div>
 
-        <WindowCard title="Daily Quote" height="h-35" bgColor="bg-[#fafaec]">
+        <WindowCard title="Daily Quote" height="h-40" bgColor="bg-[#fafaec]">
             <DailyQuote />
         </WindowCard>
         

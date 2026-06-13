@@ -1,6 +1,31 @@
-@import "tailwindcss";
+.mood-circle {
+  position: relative;
+  width: 153.5px;
+  height: 110px;
+  margin-top: 0px;
 
-@utility mood{
-    @apply text-4xl rounded-full active:bg-black p-0.5;
 }
 
+.mood {
+  font-size: 35px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+}
+
+.mood-selected {
+  background-color: black;
+  border-radius: 50%;
+}
+
+.mood-label {
+  font-size: 8px;
+  padding-top: 12px;
+  text-align: center;
+  font-weight: 500;
+  min-height: 18px;
+  margin-bottom: -10px;
+}

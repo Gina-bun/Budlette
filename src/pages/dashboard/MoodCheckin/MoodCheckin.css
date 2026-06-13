@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+@utility mood{
+    @apply text-4xl rounded-full active:bg-black p-0.5;
+}
+
